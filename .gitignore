@@ -10,3 +10,6 @@ Test.md
 !PMFBY eligibility criteria.ipynb
 # Virtual environments
 .venv
+*.md
+!README.md
+!ARCHITECTURE.md
